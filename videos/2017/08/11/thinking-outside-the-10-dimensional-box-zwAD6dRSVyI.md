@@ -5,7 +5,7 @@ channel: "3Blue1Brown"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 25:13
 date: 2017-08-11T15:41:08-07:00
-views: 3135203
+views: 3135199
 likes: 65525
 url: https://www.youtube.com/watch?v=zwAD6dRSVyI
 ---

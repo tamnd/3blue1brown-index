@@ -5,7 +5,7 @@ channel: "3Blue1Brown and minutephysics"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 22:22
 date: 2017-09-13T07:06:26-07:00
-views: 2125157
+views: 2125144
 likes: 54162
 url: https://www.youtube.com/watch?v=MzRCDLre1b4
 ---

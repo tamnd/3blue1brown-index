@@ -5,7 +5,7 @@ channel: "3Blue1Brown and Aleph 0"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 13:31
 date: 2025-08-17T06:02:50-07:00
-views: 393584
+views: 393570
 likes: 21393
 url: https://www.youtube.com/watch?v=4NlrfOl0l8U
 ---

@@ -5,7 +5,7 @@ channel: "3Blue1Brown and Ben Syversen"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 33:29
 date: 2025-09-18T07:13:05-07:00
-views: 723477
+views: 723480
 likes: 25131
 url: https://www.youtube.com/watch?v=M-MgQC6z3VU
 ---

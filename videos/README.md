@@ -1,4 +1,4 @@
-# 3Blue1Brown — Videos
+# Videos
 
 [← Back to channel](../README.md)
 
@@ -123,7 +123,7 @@
 
 | Title | Duration | Views |
 |-------|----------|-------|
-| [25 Math explainers you may enjoy \| SoME3 results](2023/10/07/25-math-explainers-you-may-enjoy-6a1fLEToyvU.md) | 22:12 | 636.8K |
+| [25 Math explainers you may enjoy \| SoME3 results](2023/10/07/25-math-explainers-you-may-enjoy-6a1fLEToyvU.md) | 22:12 | 636.9K |
 ### September 2023
 
 | Title | Duration | Views |
@@ -284,7 +284,7 @@
 
 | Title | Duration | Views |
 |-------|----------|-------|
-| [Grant Sanderson: 3Blue1Brown and the Beauty of Mathematics \| Lex Fridman Podcast #64](2020/01/07/grant-sanderson-3blue1brown-and-the-beauty-of-mathematics-U_lKUK2MCsg.md) | 1:02:46 | 959.0K |
+| [Grant Sanderson: 3Blue1Brown and the Beauty of Mathematics \| Lex Fridman Podcast #64](2020/01/07/grant-sanderson-3blue1brown-and-the-beauty-of-mathematics-U_lKUK2MCsg.md) | 1:02:46 | 959.1K |
 ## 2019
 
 ### December 2019

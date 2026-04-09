@@ -5,7 +5,7 @@ channel: "Lex Fridman"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 1:02:46
 date: 2020-01-07T09:12:53-08:00
-views: 959048
+views: 959051
 likes: 19724
 url: https://www.youtube.com/watch?v=U_lKUK2MCsg
 ---
@@ -19,7 +19,7 @@ url: https://www.youtube.com/watch?v=U_lKUK2MCsg
 | **Channel** | [Lex Fridman](../../../../README.md) |
 | **Published** | 2020-01-07T09:12:53-08:00 |
 | **Duration** | 1:02:46 |
-| **Views** | 959.0K |
+| **Views** | 959.1K |
 | **Likes** | 19.7K |
 | **YouTube** | [Watch](https://www.youtube.com/watch?v=U_lKUK2MCsg) |
 

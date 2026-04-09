@@ -5,7 +5,7 @@ channel: "Numberphile"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 32:11
 date: 2019-11-17T05:19:51-08:00
-views: 2121900
+views: 2121904
 likes: 54733
 url: https://www.youtube.com/watch?v=6_yU9eJ0NxA
 ---

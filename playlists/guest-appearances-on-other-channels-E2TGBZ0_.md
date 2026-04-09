@@ -59,7 +59,7 @@ url: https://www.youtube.com/playlist?list=PLZHQObOWTQDMhxE4XbNHLlJ56E2TGBZ0_
 
 [![Grant Sanderson: 3Blue1Brown and the ...](https://i.ytimg.com/vi/U_lKUK2MCsg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGaSd_bla4zqNr43DWHm4oGSW7oQ)](https://www.youtube.com/watch?v=U_lKUK2MCsg)
 
-`1:02:46` · 959.0K views · 2020-01-07T09:12:53-08:00
+`1:02:46` · 959.1K views · 2020-01-07T09:12:53-08:00
 
 [Video page](../videos/2020/01/07/grant-sanderson-3blue1brown-and-the-beauty-of-mathematics-U_lKUK2MCsg.md) · [YouTube](https://www.youtube.com/watch?v=U_lKUK2MCsg)
 

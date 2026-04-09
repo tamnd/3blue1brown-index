@@ -5,7 +5,7 @@ channel: "TEDx Talks"
 channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 19:02
 date: 2020-03-13T13:39:33-07:00
-views: 1592208
+views: 1592209
 likes: 68663
 url: https://www.youtube.com/watch?v=s_L-fp8gDzY
 ---

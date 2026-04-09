@@ -6,7 +6,7 @@ channel_id: UCYO_jab_esuFRV4b17AJtAw
 duration: 11:34
 date: 2022-03-19T10:03:50-07:00
 views: 51961297
-likes: 1238769
+likes: 1238770
 url: https://www.youtube.com/watch?v=uBEL3YVzMwk
 ---
 
